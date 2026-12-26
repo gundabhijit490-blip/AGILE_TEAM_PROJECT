@@ -5,7 +5,7 @@ this project is developed as part of an agile practical assignment to understand
 - student A
 - student B
 - student c
-##tools used
+## tools used
 - Github
 - agile board
 - markdown
